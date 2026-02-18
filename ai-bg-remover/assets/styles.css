@@ -1,0 +1,119 @@
+* { box-sizing: border-box; }
+:root {
+  --bg: #ffffff; /* light background */
+  --card: #f9f9f9; /* card light background */
+  --text: #333333; /* dark text */
+  --muted: #666666;
+  --accent: #42a5f5;
+  --danger: #ff5252;
+  --radius: 16px;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1, h2, h3 { margin-top: 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.field input[type="file"],
+.field textarea {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+  color: #333333;
+}
+
+.btn {
+  display: inline-block;
+  background: #007F60;
+  color: #ffffff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+}
+
+.hint { color: var(--muted); font-size: 12px; margin-top: 6px; }
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.result-card {
+  background: var(--card);
+  padding: 16px;
+  border-radius: var(--radius);
+  border: 1px solid #ddd;
+}
+
+.result-card .thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin: 8px 0 12px;
+}
+
+.muted { color: var(--muted); font-size: 12px; }
+.truncate { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+code {
+  background: #f1f1f1;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+a { color: var(--accent); }
+
+/* Force light background for inputs and textarea */
+.field input[type="file"] {
+  background: #ffffff !important;
+  color: #333333 !important;
+  border: 1px solid #ccc !important;
+}
+
+.btn {
+  background: #007F60 !important;
+  color: #ffffff !important;
+}
